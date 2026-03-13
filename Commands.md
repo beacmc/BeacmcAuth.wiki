@@ -7,6 +7,7 @@
 | /changepassword <old> <new> | Change your password | NONE |
 | /logout         | Log out of your account        | NONE    |
 | /secret         | Setting up a security question        | NONE    |
+| /link `(configurable)`         | Account linking confirmation        | NONE    |
 | /email         | Email setup        | NONE    |
 | /premium         | Switches the account to premium status        | beacmcauth.premium    |
 | /crack         | Switches the account to crack status        | beacmcauth.crack    |
