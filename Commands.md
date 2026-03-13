@@ -14,28 +14,25 @@
 | /auth         | Administrative commands        | beacmcauth.admin    |
 | /alts         | Search for alternative accounts        | beacmcauth.admin    |
 
-# Детальное объяснение
+# Detailed Explanation
 
-Команда `/login (пароль)`
+### `/login (password)`  
+**Aliases:** `/log`, `/l`  
+**Cooldown:** ~10 seconds  
+Allows a player to log in with their account password.
 
-Алиасы `/log`, `/l`
+---
 
-Заддержка: **~10 секунд**
+### `/register (password) (password)`  
+**Aliases:** `/reg`  
+**Cooldown:** ~10 seconds  
+Registers a new account with the provided password.  
 
-***
+> In the configuration, you can disable the `repeat-password` module. If disabled, players will only need to enter `/register (password)` to register.
 
-Команда `/register (пароль) (пароль)`
+---
 
-Алиасы `/reg`
-
-Заддержка: **~10 секунд**
-
-> В конфигурации можно выключить модуль `repeat-password` и для регистрации игроки должны будут ввести `/register (пароль)`
-
-***
-
-Команда `/changepassword (старый пароль) (новый пароль)`
-
-Алиасы `/changepass`, `/cpass`, `/cp`
-
-Заддержка: **~10 секунд**
+### `/changepassword (old password) (new password)`  
+**Aliases:** `/changepass`, `/cpass`, `/cp`  
+**Cooldown:** ~10 seconds  
+Changes the player’s account password securely.
