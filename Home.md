@@ -32,7 +32,7 @@ Required plugins: [PacketEvents](https://modrinth.com/plugin/packetevents)
 # Installation
 
 1. Download the plugin from the website or GitHub Actions.
-2. Move the JAR file into the `plugins` folder.
+2. Move the JAR file into the `./plugins` folder.
 3. Do the same with PacketEvents.
 4. Restart the server.
 5. Enjoy the plugin.
