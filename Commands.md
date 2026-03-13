@@ -1,4 +1,4 @@
-# Commands
+# Command list
 
 | Command         | Description                    | Permission       |
 |-----------------|--------------------------------|----------------|
