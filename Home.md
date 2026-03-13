@@ -36,18 +36,3 @@ Required plugins: [PacketEvents](https://modrinth.com/plugin/packetevents)
 3. Do the same with PacketEvents.
 4. Restart the server.
 5. Enjoy the plugin.
-
-# Commands
-
-| Command         | Description                    | Permission       |
-|-----------------|--------------------------------|----------------|
-| /login <password> | Log in to your account        | NONE     |
-| /register <password> | Register a new account      | NONE   |
-| /changepassword <old> <new> | Change your password | NONE |
-| /logout         | Log out of your account        | NONE    |
-| /secret         | Setting up a security question        | NONE    |
-| /email         | Email setup        | NONE    |
-| /premium         | Switches the account to premium status        | beacmcauth.premium    |
-| /crack         | Switches the account to crack status        | beacmcauth.crack    |
-| /auth         | Administrative commands        | beacmcauth.admin    |
-| /alts         | Search for alternative accounts        | beacmcauth.admin    |
